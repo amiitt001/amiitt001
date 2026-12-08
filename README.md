@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/amiitt001">GitHub</a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/amiitt001/">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:amitverma2k99gmail.com">Email me</a>
+  <a href="https://www.amitverma.dev/">Portfolio</a> &nbsp; / &nbsp; <a href="https://github.com/amiitt001">GitHub</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/amiittverma/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:amitverma2k99@gmail.com">Email me</a>
 </p>
 
 <p align="center"><b>AI agents. Thoughtful backends. Ideas shipped to the cloud.</b></p>
