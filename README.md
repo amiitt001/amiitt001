@@ -10,6 +10,8 @@
 
 <p align="center"><b>AI agents. Thoughtful backends. Ideas shipped to the cloud.</b></p>
 
+<p align="center"><b>Amit Verma — CSE at GCET, Noida. Former IBM AI Intern</b><br /><a href="https://www.amitverma.dev/">https://www.amitverma.dev/</a></p>
+
 ---
 
 ### 01 / The person behind the systems
