@@ -2,15 +2,7 @@
   <img src="./assets/profile-banner.svg" width="100%" alt="Amit Verma — Backend engineer and AI builder. From intelligent agents to systems that work together." />
 </p>
 
-<p align="center">
-  <a href="https://www.amitverma.dev/">Portfolio</a> &nbsp; / &nbsp; <a href="https://github.com/amiitt001">GitHub</a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/amiittverma/">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:amitverma2k99@gmail.com">Email me</a>
-</p>
-
-<p align="center"><b>AI agents. Thoughtful backends. Ideas shipped to the cloud.</b></p>
-
-<p align="center"><b>Amit Verma — CSE at GCET, Noida. Former IBM AI Intern</b><br /><a href="https://www.amitverma.dev/">https://www.amitverma.dev/</a></p>
+<p align="center"><b>Amit Verma — CSE at GCET, Noida. Former IBM AI Intern</b></p>
 
 ---
 
@@ -111,5 +103,15 @@ I enjoy learning through building and being part of technical communities.
   <b>Working on something with agents, APIs, or cloud?</b><br />
   <a href="mailto:amit.24gcebcs053@galgotiacollege.edu">Let's connect.</a>
 </p>
+
+<p align="center"><b>AI agents. Thoughtful backends. Ideas shipped to the cloud.</b></p>
+
+<p align="center">
+  <a href="https://www.amitverma.dev/">Portfolio</a> &nbsp; / &nbsp; <a href="https://github.com/amiitt001">GitHub</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/amiittverma/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:amitverma2k99@gmail.com">Email me</a>
+</p>
+
+<p align="center"><a href="https://www.amitverma.dev/">https://www.amitverma.dev/</a></p>
 
 <p align="center"><sub>LEARN DEEPLY &nbsp; / &nbsp; BUILD THOUGHTFULLY &nbsp; / &nbsp; SHIP CONSISTENTLY</sub></p>
