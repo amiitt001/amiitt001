@@ -52,33 +52,19 @@ A multi-agent evaluation system built with Google ADK and Gemini. Five specializ
                                              Verdict Synthesizer
 ```
 
-#### [DG-AI ↗](https://github.com/amiitt001/DG-AI)
-**Deadlines turned into executable plans.**
+#### [Folio ↗](https://github.com/amiitt001/folio)
+**Ask a legal question in plain English and check the source.**
 
-An AI productivity system that considers workload, calendar constraints, and task deadlines to detect risks, prioritize work, and generate recovery plans.
+Folio searches 214 provisions across four government PDFs on Indian IT and data protection law. It ranks matches locally on your CPU and links each provision to its starting page in the original PDF.
 
-`TypeScript` `Gemini` `Prisma` `Firestore` `Docker` `Cloud Run`
+`Python` `FastAPI` `SQLite` `MiniLM` `ONNX Runtime` `NumPy`
 
-#### [SkillSphere ↗](https://github.com/amiitt001/SkillSphere)
-**A clearer path from current skills to future careers.**
+#### [Dogs vs Cats Detection ↗](https://github.com/amiitt001/Dogs-Vs-Cat-detection)
+**Find each animal in an image and identify it as a dog or a cat.**
 
-AI-powered career guidance with resume analysis, skill-gap detection, career recommendations, and personalized learning paths.
+YOLOv8 locates the animals. A fine-tuned MobileNetV2 model then classifies each detected region.
 
-`TypeScript` `Node.js` `Gemini` `Vertex AI` `Firestore` `Docker`
-
-<details>
-<summary><b>More from the workbench — vision, utilities & automation</b></summary>
-
-<br />
-
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| [Dogs vs Cats Detection](https://github.com/amiitt001/Dogs-Vs-Cat-detection) | Locates animals with YOLOv8, then classifies them with a fine-tuned MobileNetV2. | Python · PyTorch · OpenCV |
-| [QR Code Generator & PDF Converter](https://github.com/amiitt001/llc) | Generates QR codes and converts documents to PDF in the browser, with client-side file processing. | TypeScript · Vite · Vercel |
-| [Exam Management System](https://github.com/amiitt001/Exam-Management-System) | Manages examinations, student records, and results through a structured CRUD backend. | Python · REST API · SQLite · PostgreSQL |
-| [TechNova Automation](https://github.com/amiitt001/technova-n8n) | Connects APIs and webhooks into multi-step workflows that automate repetitive work. | n8n · APIs · Webhooks |
-
-</details>
+`Python` `PyTorch` `YOLOv8` `MobileNetV2` `OpenCV`
 
 ### 03 / The toolbox
 
