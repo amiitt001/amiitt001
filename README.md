@@ -106,7 +106,7 @@ I enjoy learning through building and being part of technical communities.
 
 <p align="center">
   <a href="https://www.amitverma.dev/">Portfolio</a> &nbsp; / &nbsp; <a href="https://github.com/amiitt001">GitHub</a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/amiitt001/">LinkedIn</a> &nbsp; / &nbsp; · [Projects](https://www.amitverma.dev/projects/) &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/amiitt001/">LinkedIn</a> &nbsp; / &nbsp;  <a href="https://www.amitverma.dev/projects/">Project</a> &nbsp; / &nbsp;
   <a href="mailto:amitverma2k99@gmail.com">Email me</a>
 </p>
 
