@@ -1,25 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Amit Verma — AI and Python developer, GCET Noida">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b111b"/>
-      <stop offset="0.55" stop-color="#171233"/>
-      <stop offset="1" stop-color="#2b1650"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#72f5c4"/>
-      <stop offset="1" stop-color="#a78bfa"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="320" fill="url(#bg)"/>
-  <circle cx="1050" cy="40" r="180" fill="#7c3aed" opacity="0.18"/>
-  <circle cx="1120" cy="300" r="140" fill="#72f5c4" opacity="0.10"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Amit Verma — AI and Python developer, IBM AI Intern, GCET Noida">
+  <rect width="1200" height="340" fill="#0d1117"/>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <rect x="72" y="72" width="104" height="104" rx="24" fill="none" stroke="url(#accent)" stroke-width="3"/>
-    <text x="124" y="142" text-anchor="middle" font-size="44" font-weight="700" fill="#ffffff">AV</text>
-    <text x="216" y="118" font-size="58" font-weight="800" fill="#ffffff">Amit Verma</text>
-    <text x="218" y="162" font-size="27" fill="#c4b5fd">AI &amp; Python Developer · IBM AI Intern</text>
-    <text x="218" y="202" font-size="22" fill="#aebdd0">GCET, Noida · CSE Class of 2028</text>
-    <rect x="218" y="228" width="420" height="4" rx="2" fill="url(#accent)"/>
-    <text x="218" y="268" font-size="21" letter-spacing="3" fill="#72f5c4">AI AGENTS · BACKENDS · CLOUD</text>
+    <text x="84" y="128" font-size="72" font-weight="800" fill="#ffffff">Amit Verma</text>
+    <text x="86" y="178" font-size="28" fill="#c9d1d9">AI &amp; Python Developer · IBM AI Intern</text>
+    <text x="86" y="220" font-size="21" fill="#8b949e">GCET, Noida · CSE Class of 2028</text>
+    <rect x="86" y="248" width="300" height="4" rx="2" fill="#ffffff"/>
+    <text x="86" y="292" font-size="19" letter-spacing="4" fill="#8b949e">AGENTS · BACKENDS · CLOUD</text>
+  </g>
+  <g font-family="Consolas, Menlo, monospace" font-size="21" font-weight="700" text-anchor="middle">
+    <g transform="rotate(-8 950 170)">
+      <rect x="790" y="62" width="96" height="96" rx="16" fill="#ffffff"/><text x="838" y="120" fill="#0d1117">Py</text>
+      <rect x="902" y="62" width="96" height="96" rx="16" fill="#161b22" stroke="#30363d"/><text x="950" y="120" fill="#ffffff">AI</text>
+      <rect x="1014" y="62" width="96" height="96" rx="16" fill="#161b22" stroke="#30363d"/><text x="1062" y="120" fill="#c9d1d9">C++</text>
+      <rect x="790" y="174" width="96" height="96" rx="16" fill="#161b22" stroke="#30363d"/><text x="838" y="232" fill="#c9d1d9">API</text>
+      <rect x="902" y="174" width="96" height="96" rx="16" fill="#ffffff"/><text x="950" y="232" fill="#0d1117">AV</text>
+      <rect x="1014" y="174" width="96" height="96" rx="16" fill="#161b22" stroke="#30363d"/><text x="1062" y="232" fill="#8b949e">☁</text>
+    </g>
   </g>
 </svg>
