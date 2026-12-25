@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Amit Verma — AI and Python developer, IBM AI Intern, GCET Noida" />
+  <img src="./assets/profile-banner-mono.svg" width="100%" alt="Amit Verma — AI and Python developer, IBM AI Intern, GCET Noida" />
 </p>
 
 <p align="center">

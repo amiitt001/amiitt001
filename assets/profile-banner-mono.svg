@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Amit Verma — AI and Python developer, IBM AI Intern, GCET Noida">
+  <rect width="1200" height="340" fill="#0d1117"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="84" y="128" font-size="72" font-weight="800" fill="#ffffff">Amit Verma</text>
+    <text x="86" y="178" font-size="28" fill="#c9d1d9">AI &amp; Python Developer · IBM AI Intern</text>
+    <text x="86" y="220" font-size="21" fill="#8b949e">GCET, Noida · CSE Class of 2028</text>
+    <rect x="86" y="248" width="300" height="4" rx="2" fill="#ffffff"/>
+    <text x="86" y="292" font-size="19" letter-spacing="4" fill="#8b949e">AGENTS · BACKENDS · CLOUD</text>
+  </g>
+  <g font-family="Consolas, Menlo, monospace" font-size="21" font-weight="700" text-anchor="middle">
+    <g transform="rotate(-8 950 170)">
+      <rect x="790" y="62" width="96" height="96" rx="16" fill="#ffffff"/><text x="838" y="120" fill="#0d1117">Py</text>
+      <rect x="902" y="62" width="96" height="96" rx="16" fill="#161b22" stroke="#30363d"/><text x="950" y="120" fill="#ffffff">AI</text>
+      <rect x="1014" y="62" width="96" height="96" rx="16" fill="#161b22" stroke="#30363d"/><text x="1062" y="120" fill="#c9d1d9">C++</text>
+      <rect x="790" y="174" width="96" height="96" rx="16" fill="#161b22" stroke="#30363d"/><text x="838" y="232" fill="#c9d1d9">API</text>
+      <rect x="902" y="174" width="96" height="96" rx="16" fill="#ffffff"/><text x="950" y="232" fill="#0d1117">AV</text>
+      <rect x="1014" y="174" width="96" height="96" rx="16" fill="#161b22" stroke="#30363d"/><text x="1062" y="232" fill="#8b949e">☁</text>
+    </g>
+  </g>
+</svg>
