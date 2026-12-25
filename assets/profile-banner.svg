@@ -1,37 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
-  <title id="title">Amit Verma — Backend engineer and AI builder</title>
-  <desc id="desc">A dark engineering canvas with a connected diagram of agents, APIs, data, and cloud.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Amit Verma — AI and Python developer, GCET Noida">
   <defs>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1d2938" stroke-width="1"/></pattern>
-    <linearGradient id="accent"><stop stop-color="#72f5c4"/><stop offset="1" stop-color="#7aa9ff"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b111b"/>
+      <stop offset="0.55" stop-color="#171233"/>
+      <stop offset="1" stop-color="#2b1650"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#72f5c4"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
   </defs>
-  <rect width="1200" height="400" rx="20" fill="#0b111b"/>
-  <rect width="1200" height="400" rx="20" fill="url(#grid)" opacity=".65"/>
-  <path d="M48 48H1152" stroke="#273444"/>
-  <circle cx="50" cy="27" r="4" fill="#72f5c4"/>
-  <g font-family="monospace" font-size="12" letter-spacing="2" fill="#9baec3">
-    <text x="65" y="31">AMIT / SYSTEMS LAB</text><text x="1000" y="31">BUILD · LEARN</text>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <circle cx="1050" cy="40" r="180" fill="#7c3aed" opacity="0.18"/>
+  <circle cx="1120" cy="300" r="140" fill="#72f5c4" opacity="0.10"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <rect x="72" y="72" width="104" height="104" rx="24" fill="none" stroke="url(#accent)" stroke-width="3"/>
+    <text x="124" y="142" text-anchor="middle" font-size="44" font-weight="700" fill="#ffffff">AV</text>
+    <text x="216" y="118" font-size="58" font-weight="800" fill="#ffffff">Amit Verma</text>
+    <text x="218" y="162" font-size="27" fill="#c4b5fd">AI &amp; Python Developer · IBM AI Intern</text>
+    <text x="218" y="202" font-size="22" fill="#aebdd0">GCET, Noida · CSE Class of 2028</text>
+    <rect x="218" y="228" width="420" height="4" rx="2" fill="url(#accent)"/>
+    <text x="218" y="268" font-size="21" letter-spacing="3" fill="#72f5c4">AI AGENTS · BACKENDS · CLOUD</text>
   </g>
-  <text x="56" y="112" font-family="monospace" font-size="14" letter-spacing="3" fill="#72f5c4">BACKEND ENGINEER / AI BUILDER</text>
-  <text x="51" y="191" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="72" letter-spacing="-3" fill="#f1f5fc">Amit Verma.</text>
-  <g font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#aebdd0">
-    <text x="56" y="238">From intelligent agents</text><text x="56" y="270">to systems that work together.</text>
-  </g>
-  <path d="M56 307H570" stroke="#273444"/>
-  <text x="56" y="343" font-family="monospace" font-size="14" fill="#9baec3">PYTHON + TYPESCRIPT   /   GOOGLE CLOUD</text>
-  <g fill="none" stroke="url(#accent)" stroke-width="2">
-    <path d="M885 130V179M885 229V278M805 204H744V303H805M965 204H1026V303H965"/>
-  </g>
-  <g fill="#101c2b" stroke="#34465e">
-    <rect x="805" y="80" width="160" height="50" rx="8"/>
-    <rect x="805" y="179" width="160" height="50" rx="8" stroke="#72f5c4"/>
-    <rect x="665" y="278" width="160" height="50" rx="8"/>
-    <rect x="945" y="278" width="160" height="50" rx="8"/>
-    <rect x="845" y="278" width="80" height="50" rx="8"/>
-  </g>
-  <g text-anchor="middle" font-family="monospace" font-size="15" fill="#e0eaf7">
-    <text x="885" y="111">AI AGENTS</text><text x="885" y="210" fill="#72f5c4">BACKEND / API</text>
-    <text x="745" y="309">DATA</text><text x="885" y="309">JOBS</text><text x="1025" y="309">CLOUD</text>
-  </g>
-  <text x="885" y="362" text-anchor="middle" font-family="monospace" font-size="12" letter-spacing="2" fill="#8196af">IDEA → ARCHITECTURE → DEPLOYMENT</text>
 </svg>
